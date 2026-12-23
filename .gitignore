@@ -1,0 +1,20 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & secrets (keep only *.example templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+declarative-agent/env/.env.dev
+declarative-agent/env/.env.*.user
+declarative-agent/appPackage/build/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
